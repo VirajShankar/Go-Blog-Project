@@ -1,0 +1,13 @@
+{
+  "name": "blog-platform",
+  "version": "1.0.0",
+  "description": "A modern blog platform with Go backend and vanilla JavaScript frontend",
+  "scripts": {
+    "start": "go run main.go",
+    "build": "go build -o blog-platform main.go",
+    "dev": "go run main.go"
+  },
+  "keywords": ["blog", "go", "javascript", "web"],
+  "author": "Your Name",
+  "license": "MIT"
+}
